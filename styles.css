@@ -1,0 +1,31 @@
+body {
+    font-family: Arial;
+    background: #eeeeee;
+    text-align: center;
+}
+
+.box {
+ background: white;
+    width: 360px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+input, select {
+    width: 90%;
+    padding: 8px;
+    margin-top: 4px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#result {
+    background: white;
+    width: 360px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: left;
+}
