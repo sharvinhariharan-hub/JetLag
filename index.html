@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html>
 
 <head>
     <title>Jet Lag Planner</title>
-    <link rel=""stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -14,66 +13,19 @@
 
     <div class="box">
 
-        <p>Flying FROM which time zone?</p>
-        <select id="fromZone">
-            <option value="-12">UTC-12 (Far West Pacific)</option>
-            <option value="-11">UTC-11 (Samoa)</option>
-            <option value="-10">UTC-10 (Hawaii)</option>
-            <option value="-9">UTC-9 (Alaska)</option>
-            <option value="-8">UTC-8 (Los Angeles)</option>
-            <option value="-7">UTC-7 (Denver)</option>
-            <option value="-6">UTC-6 (Chicago, Mexico City)</option>
-            <option value="-5">UTC-5 (New York, Toronto)</option>
-            <option value="-4">UTC-4 (Halifax)</option>
-            <option value="-3">UTC-3 (Brazil, Argentina)</option>
-            <option value="-2">UTC-2 (Mid Atlantic)</option>
-            <option value="-1">UTC-1 (Azores)</option>
-            <option value="0">UTC+0 (London, Lisbon)</option>
-            <option value="1">UTC+1 (Paris, Berlin)</option>
-            <option value="2">UTC+2 (Cairo, Johannesburg)</option>
-            <option value="3">UTC+3 (Moscow, Riyadh)</option>
-            <option value="4">UTC+4 (Dubai)</option>
-            <option value="5">UTC+5 (Islamabad)</option>
-            <option value="5.5" selected>UTC+5:30 (India, Sri Lanka)</option>
-            <option value="6">UTC+6 (Dhaka)</option>
-            <option value="7">UTC+7 (Bangkok, Jakarta)</option>
-            <option value="8">UTC+8 (Singapore, China)</option>
-            <option value="9">UTC+9 (Tokyo, Seoul)</option>
-            <option value="10">UTC+10 (Sydney)</option>
-            <option value="12">UTC+12 (New Zealand)</option>
+        <p>Flying FROM which country?</p>
+        <select id="fromCountry" onchange="updateZone('fromCountry', 'fromZone')">
         </select>
 
-        <p>Flying TO which time zone?</p>
-        <select id="toZone">
-            <option value="-12">UTC-12 (Far West Pacific)</optin>
-            <option value="-11">UTC-11 (Samoa)</option>
-            <option value="-10">UTC-10 (Hawaii)</option>
-            <option value="-9">UTC-9 (Alaska)</option>
-            <option value="-8">UTC-8 (Los Angeles)</option>
-            <option value="-7">UTC-7 (Denver)</option>
-         <option value="-6">UTC-6 (Chicago, Mexico City)</option>
-            <option value="-5">UTC-5 (New York, Toronto)</option>
-            <option value="-4">UTC-4 (Halifax)</option>
-            <option value="-3">UTC-3 (Brazil, Argentina)</option>
-            <option value="-2">UTC-2 (Mid Atlantic)</option>
-            <option value="-1">UTC-1 (Azores)</option>
-            <option value="0">UTC+0 (London, Lisbon)</option>
-            <option value="1">UTC+1 (Paris, Berlin)</option>
-            <option value="2">UTC+2 (Cairo, Johannesburg)</option>
-            <option value="3">UTC+3 (Moscow, Riyadh)</option>
-            <option value="4">UTC+4 (Dubai)</option>
-            <option value="5">UTC+5 (Islamabad)</option>
-            <option value="5.5">UTC+5:30 (India, Sri Lanka)</option>
-            <option value="6">UTC+6 (Dhaka)</option>
-            <option value="7">UTC+7 (Bangkok, Jakarta)</option>
-            <option value="8">UTC+8 (Singapore, China)</option>
-            <option value="9">UTC+9 (Tokyo, Seoul)</option>
-            <option value="10">UTC+10.(Sydney)</option>
-            <option value="12">UTC+12 (New Zealand)</option>
+        <p>Flying TO which country?</p>
+        <select id="toCountry" onchange="updateZone('toCountry', 'toZone')">
         </select>
+
+        <input type="hidden" id="fromZone" value="5.5">
+        <input type="hidden" id="toZone" value="5.5">
 
         <p>What time does your flight leave? (your local time)</p>
-        <input id="departTime" type="time" value="08:00">
+      <input id="departTime" type="time" value="08:00">
 
         <p>How many hours is the flight?</p>
         <input id="flightHours" type="number" placeholder="Example: 9">
@@ -82,7 +34,7 @@
         <select id="sleepType">
             <option value="early">Early - before 10pm</option>
             <option value="normal">Normal - around 11pm</option>
-         <option value="late">Late - after midnight</option>
+            <option value="late">Late - after midnight</option>
         </select>
 
         <p>Do you drink coffee or tea?</p>
